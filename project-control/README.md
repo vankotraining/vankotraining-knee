@@ -11,6 +11,7 @@ Tento soubor je pouze rozcestník. Aktuální backlog ani průběžný stav se s
 | Skutečný produkční deployment a jeho ověření | [`PRODUCTION_STATUS.md`](./PRODUCTION_STATUS.md) |
 | Stabilní architektonická a datová rozhodnutí | [`decisions/`](./decisions/) |
 | Provoz, incidenty, migrace a zálohy | [`operations.md`](./operations.md) |
+| Návrh Mobile, BLE a podmínky M0 | [Vanko Training Mobile](./mobile/README.md) |
 | Historické implementační a ověřovací důkazy | Ostatní datované a feature dokumenty v této složce |
 
 ## Hierarchie při rozporu

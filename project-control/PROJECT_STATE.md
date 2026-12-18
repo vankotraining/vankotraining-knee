@@ -1,5 +1,11 @@
 # Project state
 
+## 2026-12-18 · Vanko Training Mobile
+
+- **Navrženo** v [samostatném workstreamu](./mobile/README.md) nad výchozím `main` `700792cbaee480e9a6ac9be3bbbf6185143edb18`. Rozsah této změny je pouze dokumentace.
+- Mobile M0–M5 nemají v tomto workstreamu implementaci, testované APK, nasazení, fyzické ověření ani uživatelskou akceptaci. Stávající Android share receiver není BLE aplikace.
+- Další rozhodnutí pro Mobile je schválení anonymního offline M0. Implementační WIP je 0. [Produkční stav](./PRODUCTION_STATUS.md) zůstává nezávislý.
+
 ## Tindeq save UX PR #32 — release 2026-10-30
 
 - PR #32 merged to main: 97e07527af8e5110b076c2d93d1e20dd4fdc63ce. User explicitly approved deployment on 2026-10-30.
