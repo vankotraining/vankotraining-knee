@@ -60,3 +60,7 @@ Knee aplikace je interní nástroj pro bezpečné ukládání, vyhodnocování a
 - produkční ověření je zaznamenáno pouze po výslovné uživatelské kontrole;
 - změny kritického workflow mají automatizovaný test nebo explicitní reprodukovatelný smoke test;
 - běžný mobilní tok není blokován překrytím nebo nečitelným rozhraním.
+
+## Vanko Training Mobile · návrh k posouzení
+
+[Samostatný workstream](./mobile/README.md) zkoumá přímý BLE záznam v mobilu. První navržený krok M0 je lokální Android test s neosobní zátěží. Změny schématu, přístup ke klientům, rozšíření oprávnění a cloudová archivace raw signálu nejsou tímto návrhem schváleny. Nadále platí [ADR 0001](./decisions/0001-foundational-architecture-and-data.md).

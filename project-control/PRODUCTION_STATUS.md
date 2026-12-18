@@ -1,5 +1,10 @@
 # Production status
 
+## 2026-12-18 · Kontrola před přípravou Mobile
+
+- Před založením dokumentační větve ukazuje `knee.vankotraining.cz` na `dpl_5fk4HDswX7RFQR5ecXhYSWfbEhTa`, stav READY, `main` `700792cbaee480e9a6ac9be3bbbf6185143edb18`. Jde o dokumentační commit po #32. Dřívější deployment níže je historický.
+- Veřejný vstup zobrazil přihlášení. Přihlášený zápis a read-back nebyly v této kontrole provedeny. [Mobile](./mobile/README.md) je pouze návrh. V rámci přípravy se nemění runtime, produkční data, konfigurace ani schéma.
+
 ## Tindeq save UX PR #32 — release 2026-10-30
 
 - PR #32 merged to main: 97e07527af8e5110b076c2d93d1e20dd4fdc63ce. User explicitly approved deployment on 2026-10-30.
